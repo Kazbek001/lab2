@@ -91,3 +91,130 @@ main,footer,.hero,.page-banner{position:relative;z-index:10}
   .container{max-width:1400px}
   .hero{min-height:75vh}.hero h1{font-size:58px}
   .p-fixed{--hh:78px}.grid-3{gap:40px}.card img{height:260px}body{font-size:18px}}
+
+
+/* ===== PRACTICE TASK 5 ===== */
+
+.practice5-container {
+  width: 100%;
+  max-width: 1100px;
+  margin: 35px auto;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+.practice5-container h1 {
+  margin-bottom: 12px;
+}
+
+.practice5-card {
+  width: 100%;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 30px;
+  margin: 22px 0;
+  box-sizing: border-box;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  color: #1e293b;
+}
+
+.practice5-card h2 {
+  font-size: 24px;
+  margin: 0 0 15px;
+  color: #1e293b;
+}
+
+.practice5-card p {
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.practice5-field {
+  margin-bottom: 22px;
+}
+
+.practice5-field label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.practice5-field input,
+.practice5-field textarea {
+  display: block;
+  width: 100%;
+  max-width: 600px;
+  min-height: 43px;
+  padding: 11px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  background: #ffffff;
+  color: #1e293b;
+  font-size: 15px;
+  box-sizing: border-box;
+}
+
+.practice5-field input[type="file"] {
+  padding: 9px;
+}
+
+.practice5-field textarea {
+  min-height: 130px;
+  resize: vertical;
+}
+
+.practice5-field input:focus,
+.practice5-field textarea:focus {
+  outline: 2px solid #c5a052;
+  outline-offset: 1px;
+}
+
+.field-error {
+  display: block;
+  color: #dc2626;
+  font-size: 13px;
+  margin-top: 6px;
+}
+
+.practice5-btn {
+  display: inline-block;
+  padding: 12px 22px;
+  margin: 5px 5px 5px 0;
+  min-height: 44px;
+  background: #c5a052;
+  color: #ffffff;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.practice5-btn:hover {
+  background: #a8863f;
+}
+
+.practice5-image {
+  display: block;
+  width: 100%;
+  max-width: 850px;
+  height: auto;
+  margin-top: 20px;
+  border-radius: 10px;
+}
+
+@media (max-width: 600px) {
+  .practice5-container {
+    padding: 0 15px;
+  }
+
+  .practice5-card {
+    padding: 20px;
+  }
+
+  .practice5-btn {
+    width: 100%;
+  }
+}
+
