@@ -4,9 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="5674d1d4-6266-4a29-a52e-c3eb4984519a" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/javascript.html" afterDir="false" />
+    <list default="true" id="5674d1d4-6266-4a29-a52e-c3eb4984519a" name="Changes" comment="task5">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/task5..js" beforeDir="false" afterPath="$PROJECT_DIR$/task5.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -93,11 +93,39 @@
       <updated>1791632083769</updated>
       <workItem from="1791632084869" duration="6320000" />
       <workItem from="1794571980733" duration="3652000" />
-      <workItem from="1795073584134" duration="1086000" />
+      <workItem from="1795073584134" duration="3065000" />
+      <workItem from="1795108060054" duration="4793000" />
+      <workItem from="1795161020530" duration="10094000" />
+      <workItem from="1795441779546" duration="3013000" />
+      <workItem from="1795782589834" duration="1762000" />
+      <workItem from="1796386244757" duration="1718000" />
+      <workItem from="1796388419832" duration="462000" />
     </task>
+    <task id="LOCAL-00001" summary="to rina">
+      <option name="closed" value="true" />
+      <created>1795075166116</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1795075166116</updated>
+    </task>
+    <task id="LOCAL-00002" summary="task5">
+      <option name="closed" value="true" />
+      <created>1796387145893</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1796387145893</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="to rina" />
+    <MESSAGE value="task5" />
+    <option name="LAST_COMMIT_MESSAGE" value="task5" />
   </component>
 </project>

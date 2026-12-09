@@ -218,3 +218,15 @@ main,footer,.hero,.page-banner{position:relative;z-index:10}
   }
 }
 
+
+/* ===== PRACTICE 5: USERS, POSTS AND SAVED PROFILE ===== */
+.users-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:18px;}
+.users-grid .practice5-card {margin:0;}
+.api-user-card h3,.api-result h3 {color:#0d2534;margin-bottom:8px;}
+.api-user-card p {margin:5px 0;overflow-wrap:anywhere;}
+.api-result {margin-top:16px;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.6;}
+.api-result p {margin:6px 0;}
+.practice5-actions {display:flex;flex-wrap:wrap;gap:8px;}
+.practice5-btn:disabled {opacity:.45;cursor:not-allowed;}
+#postStatus,#usersStatus {margin-top:14px;}
+@media(max-width:600px){.practice5-actions{display:block}}

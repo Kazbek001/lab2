@@ -22,6 +22,8 @@
             <a href="registration.html"
                class="active">Регистрация</a>
             <a href="interactive.html">Practice 5</a>
+            <a href="users.html">Users</a>
+            <a href="posts.html">Posts</a>
         </nav>
     </div>
 </header>
@@ -83,6 +85,16 @@
                 Зарегистрироваться
             </button>
         </form>
+    </section>
+
+    <!-- TASK 5: localStorage profile -->
+    <section class="practice5-card">
+        <h2>Задание 5. Сохранённый профиль</h2>
+        <p>После успешной регистрации профиль сохраняется в браузере.
+           Здесь можно показать или удалить его.</p>
+        <button type="button" class="practice5-btn" onclick="showProfile()">Show Profile</button>
+        <button type="button" class="practice5-btn" onclick="clearProfile()">Clear Profile</button>
+        <div id="profileResult" class="api-result" aria-live="polite">No saved user data was found.</div>
     </section>
 </main>
 
