@@ -10,7 +10,8 @@ footer{background:var(--primary);color:var(--white);padding:40px 0 20px;margin-t
 .logo{grid-area:logo;font-size:24px;font-weight:bold;letter-spacing:2px;color:var(--accent)}
 header nav{grid-area:nav;overflow-x:auto;white-space:nowrap}
 header .btn{grid-area:cta}
-nav a{color:var(--white);text-decoration:none;margin:0 10px 0 0;font-weight:500;transition:.3s}
+nav a{color:var(--white);text-decoration:none;margin:0 10px 0 0;font-weight:800
+;transition:.3s}
 nav a:hover,nav a.active{color:var(--accent)}
 .btn{display:inline-block;padding:10px 22px;background:var(--accent);color:var(--white);text-decoration:none;border-radius:4px;border:none;cursor:pointer;transition:.3s;font-weight:600}
 .btn:hover{background:var(--accent-hover)}
@@ -61,6 +62,11 @@ footer a{color:#ccc;text-decoration:none}
 .p-fixed header{position:fixed;top:0;left:0;right:0}
 .author{position:fixed;right:16px;bottom:16px;background:var(--primary);color:var(--white);padding:8px 14px;border-radius:8px;font-size:13px}
 /* ===== Task 7: sticky. Меню (services.html) top:0 + липкие заголовки секций ===== */
+.sticky-demo-nav {
+    position: sticky;
+    top: 0;
+    z-index: 1050;
+}
 .p-sticky header{position:static}
 .main-nav{position:sticky;top:0;height:52px;display:flex;align-items:center;background:#0f3d21}
 .main-nav .container{overflow-x:auto;white-space:nowrap}
@@ -93,6 +99,7 @@ main,footer,.hero,.page-banner{position:relative;z-index:10}
   .p-fixed{--hh:78px}.grid-3{gap:40px}.card img{height:260px}body{font-size:18px}}
 
 
+<<<<<<< Updated upstream
 /* ===== PRACTICE TASK 5 ===== */
 
 .practice5-container {
@@ -230,3 +237,110 @@ main,footer,.hero,.page-banner{position:relative;z-index:10}
 .practice5-btn:disabled {opacity:.45;cursor:not-allowed;}
 #postStatus,#usersStatus {margin-top:14px;}
 @media(max-width:600px){.practice5-actions{display:block}}
+=======
+
+
+/* Исправленная шапка services.html */
+.p-sticky header {
+    position: relative;
+    top: auto;
+    z-index: 1000;
+    background: #0d2534;
+    padding: 12px 0;
+}
+
+.p-sticky .header-row {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    grid-template-areas: "logo nav cta";
+    align-items: center;
+    gap: 20px;
+}
+
+.p-sticky .logo {
+    grid-area: logo;
+    white-space: nowrap;
+}
+
+/* Переносим существующее меню в шапку визуально */
+.p-sticky .main-nav {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: auto;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    z-index: 1001;
+}
+
+.p-sticky .main-nav .container {
+    width: auto;
+    max-width: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    overflow: visible;
+    white-space: nowrap;
+}
+
+.p-sticky .main-nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    margin: 0;
+}
+
+.p-sticky .main-nav a:hover,
+.p-sticky .main-nav a.active {
+    color: #c5a059;
+}
+
+.p-sticky header .btn {
+    grid-area: cta;
+    white-space: nowrap;
+}
+
+/* Оставляем место под шапку и меню */
+.p-sticky header {
+    min-height: 76px;
+}
+
+.p-sticky .main-nav {
+    height: 76px;
+}
+
+/* Планшеты и телефоны */
+@media (max-width: 900px) {
+    .p-sticky header {
+        padding: 12px 0;
+    }
+
+    .p-sticky .header-row {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    .p-sticky .main-nav {
+        position: static;
+        transform: none;
+        width: 100%;
+        height: auto;
+        padding: 10px 16px;
+        overflow-x: auto;
+        justify-content: flex-start;
+        background: #0d2534;
+    }
+
+    .p-sticky .main-nav .container {
+        gap: 18px;
+    }
+}
+
+>>>>>>> Stashed changes
