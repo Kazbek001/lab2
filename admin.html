@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="kk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QAZER Hotel — Әкімші панелі</title>
+    <link rel="stylesheet" href="static/bootstrap.min.css" />
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="static/hotel.js"></script>
+  </head>
+  <body>
+    <div class="bg-layer"></div>
+
+    <header>
+      <div class="container header-row">
+        <div class="logo">QAZER HOTEL</div>
+        <nav>
+          <a href="index.html">Басты бет</a>
+          <a href="rooms.html">Нөмірлер</a>
+          <a href="services.html">Қызметтер</a>
+          <a href="about.html">Біз туралы</a>
+          <a href="contact.html">Байланыс</a>
+          <a href="account.html">Кабинет</a>
+        </nav>
+        <a href="rooms.html" class="btn">Брондау</a>
+      </div>
+    </header>
+
+    <main class="container section">
+      <h1>Әкімші панелі</h1>
+      <p id="status" role="status"></p>
+      <label>Кесте<select class="form-select" id="resource"></select></label>
+      <form class="panel grid-3 my-3" id="editor" method="post"></form>
+      <div class="table-responsive">
+        <table class="table table-hover" id="records"></table>
+      </div>
+      <script type="module" src="static/admin.js"></script>
+    </main>
+    <footer>
+      <div class="container grid-4">
+        <div>
+          <div class="logo">QAZER HOTEL</div>
+          <p>Алматы қ., Жандосова 55</p>
+        </div>
+        <div>
+          <h4>Беттер</h4>
+          <p><a href="rooms.html">Нөмірлер</a></p>
+          <p><a href="services.html">Қызметтер</a></p>
+        </div>
+        <div>
+          <h4>Байланыс</h4>
+          <p>Тел: +7 (777)-622-56-51</p>
+          <p>info@qazer.kz</p>
+        </div>
+        <div>
+          <h4>Желілер</h4>
+          <p>
+            Instagram / Facebook<br /><a href="javascript.html">Practice 4</a> ·
+            <a href="interactive.html">Practice 5</a>
+          </p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 QAZER Hotel Almaty. Барлық құқықтар қорғалған.</p>
+      </div>
+    </footer>
+  </body>
+</html>

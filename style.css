@@ -10,8 +10,7 @@ footer{background:var(--primary);color:var(--white);padding:40px 0 20px;margin-t
 .logo{grid-area:logo;font-size:24px;font-weight:bold;letter-spacing:2px;color:var(--accent)}
 header nav{grid-area:nav;overflow-x:auto;white-space:nowrap}
 header .btn{grid-area:cta}
-nav a{color:var(--white);text-decoration:none;margin:0 10px 0 0;font-weight:800
-;transition:.3s}
+nav a{color:var(--white);text-decoration:none;margin:0 10px 0 0;font-weight:500;transition:.3s}
 nav a:hover,nav a.active{color:var(--accent)}
 .btn{display:inline-block;padding:10px 22px;background:var(--accent);color:var(--white);text-decoration:none;border-radius:4px;border:none;cursor:pointer;transition:.3s;font-weight:600}
 .btn:hover{background:var(--accent-hover)}
@@ -19,12 +18,12 @@ nav a:hover,nav a.active{color:var(--accent)}
 .btn-outline:hover{background:var(--accent);color:var(--white)}
 /* главная: hero / booking / rooms через grid-template-areas */
 .home{display:grid;align-content:start;grid-template-columns:100%;grid-template-areas:"hero" "booking" "rooms"}
-.hero{grid-area:hero;background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),url('https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1200&q=80') center/cover;min-height:50vh;display:grid;align-items:center;text-align:center;color:var(--white)}
+.hero{grid-area:hero;background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),url('/static/images/photo-1566073771259-6a8506099945.jpg') center/cover;min-height:50vh;display:grid;align-items:center;text-align:center;color:var(--white)}
 .hero h1{font-size:30px;margin-bottom:15px}
 .home>.container{grid-area:booking;position:relative;z-index:10}
 .section{padding:60px 0}
 .home>.section{grid-area:rooms}
-.page-banner{background:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),url('https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=1200&q=80') center/cover;padding:60px 0;text-align:center;color:var(--white)}
+.page-banner{background:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),url('/static/images/photo-1542314831-068cd1dbfeeb.jpg') center/cover;padding:60px 0;text-align:center;color:var(--white)}
 .booking-bar{background:var(--primary);padding:25px;border-radius:8px;margin-top:-40px;color:var(--white)}
 .booking-form,.grid-2,.grid-3,.grid-4{display:grid;grid-template-columns:1fr;gap:20px}
 .form-group{display:flex;flex-direction:column}
@@ -62,11 +61,6 @@ footer a{color:#ccc;text-decoration:none}
 .p-fixed header{position:fixed;top:0;left:0;right:0}
 .author{position:fixed;right:16px;bottom:16px;background:var(--primary);color:var(--white);padding:8px 14px;border-radius:8px;font-size:13px}
 /* ===== Task 7: sticky. Меню (services.html) top:0 + липкие заголовки секций ===== */
-.sticky-demo-nav {
-    position: sticky;
-    top: 0;
-    z-index: 1050;
-}
 .p-sticky header{position:static}
 .main-nav{position:sticky;top:0;height:52px;display:flex;align-items:center;background:#0f3d21}
 .main-nav .container{overflow-x:auto;white-space:nowrap}
@@ -74,7 +68,7 @@ footer a{color:#ccc;text-decoration:none}
 .sec-list h2{position:sticky;top:52px;background:var(--accent);color:var(--white);padding:8px 16px;z-index:900}
 .sec-list li{min-height:60vh;margin-bottom:20px}.sec-list p{padding:16px}
 /* ===== Task 8: z-index. Слои: фон 1 → контент 10 → бейдж/форма брони 50 → автор 900 → шапка и меню 1000 ===== */
-.bg-layer{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.12;background:url('https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1200&q=80') center/cover}
+.bg-layer{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.12;background:url('/static/images/photo-1566073771259-6a8506099945.jpg') center/cover}
 main,footer,.hero,.page-banner{position:relative;z-index:10}
 .booking-bar{position:relative;z-index:50}.badge{z-index:50}
 .author{z-index:900}header,.main-nav{z-index:1000}
@@ -99,7 +93,6 @@ main,footer,.hero,.page-banner{position:relative;z-index:10}
   .p-fixed{--hh:78px}.grid-3{gap:40px}.card img{height:260px}body{font-size:18px}}
 
 
-<<<<<<< Updated upstream
 /* ===== PRACTICE TASK 5 ===== */
 
 .practice5-container {
@@ -237,110 +230,66 @@ main,footer,.hero,.page-banner{position:relative;z-index:10}
 .practice5-btn:disabled {opacity:.45;cursor:not-allowed;}
 #postStatus,#usersStatus {margin-top:14px;}
 @media(max-width:600px){.practice5-actions{display:block}}
-=======
 
-
-/* Исправленная шапка services.html */
-.p-sticky header {
-    position: relative;
-    top: auto;
-    z-index: 1000;
-    background: #0d2534;
-    padding: 12px 0;
+/* Booking and account pages */
+.header-row, header nav, .grid-3 > *, .grid-2 > *, .booking-form > * { min-width:0 }
+header nav {max-width:100%}
+.panel, .weather {
+  background:white; padding:clamp(18px,3vw,32px); border:1px solid var(--border);
+  border-radius:10px; box-shadow:0 8px 30px #0d253410;
+}
+.compact { display:flex; flex-direction:column; gap:18px; max-width:540px }
+.wide {grid-column:1/-1}
+.panel label {font-weight:600; color:var(--primary)}
+.panel input,.panel select,.panel textarea {margin-top:6px}
+#status {margin:20px auto; font-weight:600}
+#cards {padding:0}
+#cards .card-body {display:flex;flex-direction:column;gap:12px;align-items:start}
+#cards .price {margin-top:auto}
+.card,td {overflow-wrap:anywhere}
+td {min-width:95px;max-width:280px}
+.weather {margin-top:32px;text-align:center}
+.hero,.page-banner {background-color:var(--primary)}
+.hero {padding:60px 16px 90px}
+.btn {color:#112735}
+.btn-outline {color:#75541b}
+.author {pointer-events:none}
+@media(max-width:600px){
+  .header-row {grid-template-columns:minmax(0,1fr) auto}
+  .logo {font-size:17px; letter-spacing:1px}
+  header .btn {padding:7px 12px}
+  .section {padding-top:32px}
+  .author {display:none}
+  input,select {max-width:100%;min-width:0}
+}
+@media(max-width:1023px){
+  header .header-row nav, .main-nav .container {
+    display:flex; flex-wrap:wrap; gap:6px 14px; font-size:14px;
+  }
+  header .header-row nav a,.main-nav a {margin:0}
+  .p-fixed {--hh:140px}
+  .main-nav {height:64px}
+  .sec-list h2 {top:64px}
 }
 
-.p-sticky .header-row {
-    display: grid;
-    grid-template-columns: auto 1fr auto;
-    grid-template-areas: "logo nav cta";
-    align-items: center;
-    gap: 20px;
-}
-
-.p-sticky .logo {
-    grid-area: logo;
-    white-space: nowrap;
-}
-
-/* Переносим существующее меню в шапку визуально */
-.p-sticky .main-nav {
-    position: absolute;
-    top: 0;
-    left: 50%;
-    transform: translateX(-50%);
-    width: auto;
-    height: 100%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: transparent;
-    z-index: 1001;
-}
-
-.p-sticky .main-nav .container {
-    width: auto;
-    max-width: none;
-    padding: 0;
-    margin: 0;
-    display: flex;
-    align-items: center;
-    gap: 24px;
-    overflow: visible;
-    white-space: nowrap;
-}
-
-.p-sticky .main-nav a {
-    color: #fff;
-    text-decoration: none;
-    font-weight: 600;
-    margin: 0;
-}
-
-.p-sticky .main-nav a:hover,
-.p-sticky .main-nav a.active {
-    color: #c5a059;
-}
-
-.p-sticky header .btn {
-    grid-area: cta;
-    white-space: nowrap;
-}
-
-/* Оставляем место под шапку и меню */
-.p-sticky header {
-    min-height: 76px;
-}
-
-.p-sticky .main-nav {
-    height: 76px;
-}
-
-/* Планшеты и телефоны */
-@media (max-width: 900px) {
-    .p-sticky header {
-        padding: 12px 0;
-    }
-
-    .p-sticky .header-row {
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: space-between;
-    }
-
-    .p-sticky .main-nav {
-        position: static;
-        transform: none;
-        width: 100%;
-        height: auto;
-        padding: 10px 16px;
-        overflow-x: auto;
-        justify-content: flex-start;
-        background: #0d2534;
-    }
-
-    .p-sticky .main-nav .container {
-        gap: 18px;
-    }
-}
-
->>>>>>> Stashed changes
+/* ===== JS design switch on the home page (hotel.js → #theme-toggle) =====
+   Same QAZER navy + gold identity, evening mood: other colours, fonts, image and sizes. */
+.theme-btn{margin-left:10px;color:var(--white);border:2px solid var(--accent);background:transparent}
+body.theme-evening{--primary:#081520;--text:#e8e2d4;--white:#fdfaf3;--border:#2a3a48;background:#0e1d29;color:var(--text);font-family:Georgia,'Times New Roman',serif}
+body.theme-evening .bg-layer{opacity:.08}
+body.theme-evening h1,body.theme-evening h2,body.theme-evening h3{font-family:Georgia,'Times New Roman',serif;letter-spacing:.5px}
+body.theme-evening .hero{background:linear-gradient(rgba(5,15,25,.6),rgba(5,15,25,.75)),url('/static/images/photo-1542314831-068cd1dbfeeb.jpg') center/cover;min-height:62vh}
+body.theme-evening .hero h1{font-size:clamp(2rem,5vw,3.4rem);color:var(--accent)}
+body.theme-evening .card{background:#132836;border-color:var(--border);box-shadow:0 8px 24px rgba(0,0,0,.35)}
+body.theme-evening .card img{height:270px;filter:saturate(1.1) brightness(.92)}
+body.theme-evening .card-title,body.theme-evening #rooms-heading{color:var(--accent)}
+body.theme-evening .card p,body.theme-evening .weather,body.theme-evening #status{color:#cfc8b8}
+body.theme-evening .booking-bar{background:#13293a;border:1px solid var(--accent)}
+body.theme-evening .btn{border-radius:24px;padding:12px 26px}
+body.theme-evening .theme-btn{background:var(--accent)}
+.fx{display:block;font-size:13px}
+body.theme-evening .card summary,body.theme-evening .card details{color:#e8e2d4}
+body.theme-evening .price{color:var(--accent)}
+body.theme-evening .fx{color:#b9b2a2!important}
+body.theme-evening .weather{background:#132836;border-color:var(--border)}
+body.theme-evening .weather a{color:var(--accent)}

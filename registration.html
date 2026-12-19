@@ -1,103 +1,128 @@
+<!doctype html>
+<html lang="kk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QAZER Hotel — Тіркелу</title>
+    <link rel="stylesheet" href="static/bootstrap.min.css" />
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="static/hotel.js"></script>
+  </head>
+  <body>
+    <div class="bg-layer"></div>
 
-<!DOCTYPE html>
-<html lang="ru">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-    <title>Регистрация — QAZER HOTEL</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-<div class="bg-layer"></div>
-
-<header>
-    <div class="container header-row">
+    <header>
+      <div class="container header-row">
         <div class="logo">QAZER HOTEL</div>
         <nav>
-            <a href="index.html">Главная</a>
-            <a href="rooms.html">Номера</a>
-            <a href="services.html">Услуги</a>
-            <a href="javascript.html">JavaScript</a>
-            <a href="registration.html"
-               class="active">Регистрация</a>
-            <a href="interactive.html">Practice 5</a>
-            <a href="users.html">Users</a>
-            <a href="posts.html">Posts</a>
+          <a href="index.html">Басты бет</a>
+          <a href="rooms.html">Нөмірлер</a>
+          <a href="services.html">Қызметтер</a>
+          <a href="about.html">Біз туралы</a>
+          <a href="contact.html">Байланыс</a>
+          <a href="account.html">Кабинет</a>
         </nav>
-    </div>
-</header>
+        <a href="rooms.html" class="btn">Брондау</a>
+      </div>
+    </header>
 
-<main class="practice5-container">
-    <h1>Регистрация пользователя</h1>
-    <p>Заполните все поля для регистрации.</p>
-
-    <section class="practice5-card">
-        <form id="registrationForm" novalidate>
-
-            <div class="practice5-field">
-                <label for="regUsername">Имя пользователя</label>
-                <input type="text" id="regUsername"
-                       placeholder="Минимум 2 символа">
-                <span class="field-error" id="usernameError"></span>
-            </div>
-
-            <div class="practice5-field">
-                <label for="regPassword">Пароль</label>
-                <input type="password" id="regPassword"
-                       placeholder="Введите пароль">
-                <span class="field-error" id="passwordError"></span>
-            </div>
-
-            <div class="practice5-field">
-                <label for="regConfirmPassword">
-                    Подтвердите пароль
-                </label>
-                <input type="password" id="regConfirmPassword"
-                       placeholder="Повторите пароль">
-                <span class="field-error" id="confirmError"></span>
-            </div>
-
-            <div class="practice5-field">
-                <label for="regBirthYear">Год рождения</label>
-                <input type="number" id="regBirthYear"
-                       placeholder="Например, 2000"
-                       min="1900" step="1">
-                <span class="field-error" id="birthError"></span>
-            </div>
-
-            <div class="practice5-field">
-                <label for="regPhoto">Фотография</label>
-                <input type="file" id="regPhoto"
-                       accept="image/*">
-                <span class="field-error" id="photoError"></span>
-            </div>
-
-            <div class="practice5-field">
-                <label for="regBio">Информация о себе</label>
-                <textarea id="regBio" rows="6"
-                          placeholder="Напишите минимум 30 слов о себе"></textarea>
-                <p id="wordCounter">Количество слов: 0</p>
-                <span class="field-error" id="bioError"></span>
-            </div>
-
-            <button type="submit" class="practice5-btn">
-                Зарегистрироваться
-            </button>
-        </form>
-    </section>
-
-    <!-- TASK 5: localStorage profile -->
-    <section class="practice5-card">
-        <h2>Задание 5. Сохранённый профиль</h2>
-        <p>После успешной регистрации профиль сохраняется в браузере.
-           Здесь можно показать или удалить его.</p>
-        <button type="button" class="practice5-btn" onclick="showProfile()">Show Profile</button>
-        <button type="button" class="practice5-btn" onclick="clearProfile()">Clear Profile</button>
-        <div id="profileResult" class="api-result" aria-live="polite">No saved user data was found.</div>
-    </section>
-</main>
-
-<script src="./task5.js"></script>
-</body>
+    <main class="container section">
+      <h1>Тіркелу</h1>
+      <p id="status" role="status"></p>
+      <form
+        id="register"
+        class="panel grid-2"
+        novalidate
+        method="post"
+        enctype="multipart/form-data"
+      >
+        <label
+          >Аты-жөніңіз<input
+            class="form-control"
+            name="username"
+            type="text"
+            required
+            minlength="2"
+            maxlength="60" /><small class="text-danger"></small></label
+        ><label
+          >Email<input
+            class="form-control"
+            name="email"
+            type="email"
+            required /><small class="text-danger"></small></label
+        ><label
+          >Құпиясөз<input
+            class="form-control"
+            name="password"
+            type="password"
+            required
+            maxlength="256" /><small class="text-danger"></small></label
+        ><label
+          >Құпиясөзді қайталаңыз<input
+            class="form-control"
+            name="confirm"
+            type="password"
+            required /><small class="text-danger"></small></label
+        ><label
+          >Туған жылыңыз<input
+            class="form-control"
+            name="birth_year"
+            type="number"
+            required
+            min="1900" /><small class="text-danger"></small></label
+        ><label
+          >Фотосурет · міндетті емес (JPEG / PNG, 2 МБ)<input
+            class="form-control"
+            name="photo"
+            type="file"
+            accept="image/jpeg,image/png" /><small class="text-danger"></small
+        ></label>
+        <label class="wide"
+          >Өзіңіз туралы · міндетті емес · <span id="count">0</span> сөз
+          <textarea
+            class="form-control"
+            rows="4"
+            name="bio"
+            maxlength="5000"
+          ></textarea
+          ><small class="text-danger"></small
+        ></label>
+        <button class="btn">Тіркелу</button
+        ><a href="account.html" id="signin">Жүйеге кіру</a>
+      </form>
+      <p class="mt-4">
+        <a href="practice-registration.html">Practice 5 · Local storage</a> ·
+        <a href="interactive.html">JavaScript</a> ·
+        <a href="users.html">Users</a> · <a href="posts.html">Posts</a>
+      </p>
+    </main>
+    <footer>
+      <div class="container grid-4">
+        <div>
+          <div class="logo">QAZER HOTEL</div>
+          <p>Алматы қ., Жандосова 55</p>
+        </div>
+        <div>
+          <h4>Беттер</h4>
+          <p><a href="rooms.html">Нөмірлер</a></p>
+          <p><a href="services.html">Қызметтер</a></p>
+        </div>
+        <div>
+          <h4>Байланыс</h4>
+          <p>Тел: +7 (777)-622-56-51</p>
+          <p>info@qazer.kz</p>
+        </div>
+        <div>
+          <h4>Желілер</h4>
+          <p>
+            Instagram / Facebook<br /><a href="javascript.html">Practice 4</a> ·
+            <a href="interactive.html">Practice 5</a>
+          </p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 QAZER Hotel Almaty. Барлық құқықтар қорғалған.</p>
+      </div>
+    </footer>
+  </body>
 </html>

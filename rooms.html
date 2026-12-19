@@ -1,102 +1,105 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="kk">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>QAZER Hotel — Нөмірлер</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body class="p-rooms">
-<div class="bg-layer"></div>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QAZER Hotel — Нөмірлер</title>
+    <link rel="stylesheet" href="static/bootstrap.min.css" />
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="static/hotel.js"></script>
+  </head>
+  <body class="p-rooms">
+    <div class="bg-layer"></div>
 
-<header>
-  <div class="container header-row">
-    <div class="logo">QAZER HOTEL</div>
-    <nav>
-      <a href="index.html">Басты бет</a>
-      <a href="rooms.html" class="active">Нөмірлер</a>
-      <a href="services.html">Қызметтер</a>
-      <a href="about.html">Біз туралы</a>
-      <a href="contact.html">Байланыс</a>
-    </nav>
-  </div>
-</header>
-
-<section class="page-banner">
-  <h1>Қолжетімді Нөмірлер</h1>
-  <p>Өзіңізге ұнаған бөлмені таңдап, брондауға өтіңіз</p>
-</section>
-
-<main class="section">
-  <div class="container grid-3">
-
-    <!-- Standard Room -->
-    <article class="card">
-      <img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=600&q=80" alt="Standard Room">
-      <div class="card-body">
-        <h3 class="card-title">Standard Room</h3>
-        <div class="tags"><span class="tag">Wi-Fi</span><span class="tag">A/C</span><span class="tag">TV</span><span class="tag tag-none">Minibar</span></div>
-        <p>Қонақтарға жайлы тұруға арналған ыңғайлы әрі функционалды нөмір. Нөмірде жайлы төсек, жұмыс үстелі және душы бар жеке жуынатын бөлме қарастырылған. Қонақтарға кондиционер, жалпақ экранды теледидар, тегін Wi-Fi және шай дайындауға арналған шағын аймақ ұсынылады. Нөмірдің тыныш әрі жайлы атмосферасы ұзақ күннен кейін демалуға өте қолайлы.</p>
-        <br>
-        <p class="price">49,400 ₸</p> <p class="price">/ түн</p><p class="promo">Акция: -10%</p>
-        <br>
-        <button class="btn" onclick="selectRoom('Standard Room', '49,400 ₸')">Осыны Брондау</button>
+    <header>
+      <div class="container header-row">
+        <div class="logo">QAZER HOTEL</div>
+        <nav>
+          <a href="index.html">Басты бет</a>
+          <a href="rooms.html" class="active">Нөмірлер</a>
+          <a href="services.html">Қызметтер</a>
+          <a href="about.html">Біз туралы</a>
+          <a href="contact.html">Байланыс</a>
+          <a href="account.html">Кабинет</a>
+        </nav>
+        <a class="btn" href="account.html">Кіру</a>
       </div>
-    </article>
+    </header>
 
-    <!-- Deluxe Room -->
-    <article class="card">
-      <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=600&q=80" alt="Deluxe Room">
-      <span class="badge">Хит</span>
-      <div class="card-body">
-        <h3 class="card-title">Deluxe Room</h3>
-        <div class="tags"><span class="tag">Wi-Fi</span><span class="tag">A/C</span><span class="tag">TV</span></div>
-        <p>Заманауи интерьері бар кең әрі жарық нөмір жайлылық пен әсемдікті үйлестіреді. Нөмірде үлкен төсек, ыңғайлы жұмыс аймағы және ваннасы бар жуынатын бөлме орналасқан. Қонақтарға кондиционер, жалпақ экранды теледидар, тегін Wi-Fi және кофе машинасы ұсынылады. Нөмірдің басты ерекшелігі — демалып, тыныш уақыт өткізуге арналған жайлы демалыс аймағы.</p>
-        <br>
-        <p class="price">74,400 ₸</p> <p class="price">/ түн</p><p class="promo">Акция: -10%</p>
-        <br>
-        <button class="btn" onclick="selectRoom('Deluxe Room', '74,400 ₸')">Осыны Брондау</button>
+    <section class="page-banner">
+      <h1>Қолжетімді Нөмірлер</h1>
+      <p>Өзіңізге ұнаған бөлмені таңдап, брондауға өтіңіз</p>
+    </section>
+
+    <main class="container section">
+      <form class="panel grid-3" id="filters" action="rooms.html">
+        <label
+          >Келу күні<input
+            class="form-control"
+            name="check_in"
+            type="date" /><small class="text-danger"></small></label
+        ><label
+          >Кету күні<input
+            class="form-control"
+            name="check_out"
+            type="date" /><small class="text-danger"></small></label
+        ><label
+          >Қонақтар<input
+            class="form-control"
+            name="guests"
+            type="number"
+            min="1"
+            max="100"
+            value="1" /><small class="text-danger"></small
+        ></label>
+        <label
+          >Нөмір түрі<input
+            class="form-control"
+            name="room_type"
+            placeholder="Deluxe"
+        /></label>
+        <label
+          >Ең жоғары баға · ₸<input
+            class="form-control"
+            name="price"
+            type="number"
+            min="0"
+            step=".01"
+        /></label>
+        <button class="btn align-self-end">Іздеу</button>
+      </form>
+      <p id="status" role="status"></p>
+      <div id="cards" class="container grid-3"></div>
+      <p class="weather" id="rates">Валюта бағамы…</p>
+    </main>
+    <footer>
+      <div class="container grid-4">
+        <div>
+          <div class="logo">QAZER HOTEL</div>
+          <p>Алматы қ., Жандосова 55</p>
+        </div>
+        <div>
+          <h4>Беттер</h4>
+          <p><a href="rooms.html">Нөмірлер</a></p>
+          <p><a href="services.html">Қызметтер</a></p>
+        </div>
+        <div>
+          <h4>Байланыс</h4>
+          <p>Тел: +7 (777)-622-56-51</p>
+          <p>info@qazer.kz</p>
+        </div>
+        <div>
+          <h4>Желілер</h4>
+          <p>
+            Instagram / Facebook<br /><a href="javascript.html">Practice 4</a> ·
+            <a href="interactive.html">Practice 5</a>
+          </p>
+        </div>
       </div>
-    </article>
-
-    <!-- Executive Suite -->
-    <article class="card">
-      <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=600&q=80" alt="Executive Suite">
-      <span class="badge">Жаңа</span>
-      <div class="card-body">
-        <h3 class="card-title">Executive Suite</h3>
-        <div class="tags"><span class="tag">Wi-Fi</span><span class="tag">A/C</span><span class="tag">TV</span></div>
-        <p>Премиум деңгейдегі люкс нөмір.Барынша жайлылық пен жеке кеңістікті бағалайтын қонақтарға арналған сәнді нөмір. Нөмірде бөлек жатын бөлме, кең қонақ бөлмесі, жұмыс аймағы және ваннасы бар жуынатын бөлме қарастырылған. Қонақтар арнайы лаундж қызметін пайдалана алады. Лаунджда жеңіл тағамдар мен десерттер, кешкі тағамдар, алкогольді және алкогольсіз сусындар ұсынылады. Сонымен қатар жеке консьерж қызметі, газеттер және тегін Wi-Fi қолжетімді. Нөмір кондиционермен, кофе машинасымен және жалпақ экранды теледидармен жабдықталған.</p>
-        <br>
-        <p class="price">95,400 ₸</p> <p class="price">/ түн</p><p class="promo">Акция: -10%</p>
-        <br>
-        <button class="btn" onclick="selectRoom('Executive Suite', '95,400 ₸')">Осыны Брондау</button>
+      <div class="footer-bottom">
+        <p>&copy; 2026 QAZER Hotel Almaty. Барлық құқықтар қорғалған.</p>
       </div>
-    </article>
-
-  </div>
-</main>
-
-<footer>
-  <div class="container grid-4">
-    <div><div class="logo">QAZER HOTEL</div><p>Алматы қ., Жандосова 55</p></div>
-    <div><h4>Беттер</h4><p><a href="rooms.html">Нөмірлер</a></p><p><a href="services.html">Қызметтер</a></p></div>
-    <div><h4>Байланыс</h4><p>Тел: +7 (777)-622-56-51</p><p>info@qazer.kz</p></div>
-    <div><h4>Желілер</h4><p>Instagram / Facebook</p></div>
-  </div>
-  <div class="footer-bottom"><p>&copy; 2026 QAZER Hotel Almaty. Барлық құқықтар қорғалған.</p></div>
-</footer>
-
-<script>
-
-  function selectRoom(name, price) {
-    // Таңдалған бөлме аты мен бағасын браузер жадына сақтау
-    localStorage.setItem('selectedRoomName', name);
-    localStorage.setItem('selectedRoomPrice', price);
-    window.location.href = 'checkout.html';
-  }
-</script>
-
-<div class="author">made by qazer </div>
-</body>
+    </footer>
+    <div class="author">made by qazer</div>
+  </body>
 </html>

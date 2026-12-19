@@ -247,6 +247,7 @@ function changeStyles() {
     let main = document.getElementById("demoContent");
 
     main.style.fontFamily = "Georgia, serif";
+    main.style.fontSize = "1.1rem";
     main.style.color = "#713f12";
 
     let card = main.querySelector(".practice5-card");
